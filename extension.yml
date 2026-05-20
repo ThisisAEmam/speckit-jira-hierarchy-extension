@@ -1,0 +1,51 @@
+schema_version: "1.0"
+
+extension:
+  id: "jira-hierarchy"
+  name: "Speckit JIRA Hierarchy Specs"
+  version: "0.1.0"
+  description: "Epic/Story/SR hierarchy for spec directories mirroring JIRA structure"
+  author: "ThisisAEmam"
+  repository: "https://github.com/ThisisAEmam/speckit-jira-hierarchy-extension"
+  license: "MIT"
+  homepage: "https://github.com/ThisisAEmam/speckit-jira-hierarchy-extension"
+
+requires:
+  speckit_version: ">=0.8.0"
+
+provides:
+  commands:
+    - name: "speckit.jira-hierarchy.epic"
+      file: "commands/epic.md"
+      description: "Create an epic-level spec directory with high-level business context"
+    - name: "speckit.jira-hierarchy.story"
+      file: "commands/story.md"
+      description: "Create a user story spec sub-directory inside an existing epic"
+    - name: "speckit.jira-hierarchy.sr"
+      file: "commands/sr.md"
+      description: "Create a standalone service request spec directory with no parent epic"
+
+  config:
+    - name: "jira-hierarchy-config.yml"
+      template: "config-template.yml"
+      description: "Speckit JIRA hierarchy extension configuration"
+      required: false
+
+  templates:
+    - file: "templates/epic-spec-template.md"
+      description: "Template for epic-level spec.md"
+    - file: "templates/story-spec-template.md"
+      description: "Template for story-level spec.md"
+    - file: "templates/story-plan-template.md"
+      description: "Template for story-level plan.md"
+    - file: "templates/story-tasks-template.md"
+      description: "Template for story-level tasks.md"
+    - file: "templates/sr-spec-template.md"
+      description: "Template for standalone SR spec.md"
+
+tags:
+  - "jira"
+  - "hierarchy"
+  - "epic"
+  - "agile"
+  - "process"

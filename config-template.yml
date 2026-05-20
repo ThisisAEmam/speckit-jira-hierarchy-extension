@@ -1,0 +1,31 @@
+# Speckit JIRA Hierarchy Extension Configuration
+# Copy this file to jira-hierarchy-config.yml and customize
+
+# Naming conventions for epic and story directories
+naming:
+  # Prefix format for directory numbering (zero-padded to this width)
+  number_padding: 3  # 001, 002, 003...
+
+  # Epic directory naming: "{number}-{slug}"
+  epic_prefix: ""  # Optional prefix before number, e.g., "epic-"
+
+  # Story directory naming: "{number}-{slug}"
+  story_prefix: ""  # Optional prefix before number, e.g., "story-"
+
+# Branch naming conventions
+branches:
+  epic_pattern: "epic/{epic-slug}"
+  story_pattern: "story/{epic-slug}/{story-slug}"
+
+# Spec artifacts to generate for each story
+story_artifacts:
+  spec: true      # Always generate spec.md
+  plan: true      # Generate plan.md placeholder
+  tasks: true     # Generate tasks.md placeholder
+
+# Epic spec behavior
+epic:
+  # Whether to create a stories/ sub-directory on epic creation
+  create_stories_dir: true
+  # Whether to include a user stories overview table in epic spec.md
+  include_stories_table: true

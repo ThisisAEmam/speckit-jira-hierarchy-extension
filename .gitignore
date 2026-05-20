@@ -1,0 +1,10 @@
+# Spec Kit extension artifacts
+*.pyc
+__pycache__/
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Local config (not version controlled)
+jira-hierarchy-config.local.yml
