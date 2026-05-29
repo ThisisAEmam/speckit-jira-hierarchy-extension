@@ -134,7 +134,7 @@ specs/003-sr-upgrade-node-to-22/
 
 # From GitHub archive
 specify extension add jira-hierarchy --from \
-  https://github.com/ThisisAEmam/speckit-jira-hierarchy-extension/archive/refs/tags/0.1.0.zip
+  https://github.com/SpecBridge/speckit-jira-hierarchy-extension/archive/refs/tags/0.1.0.zip
 
 # Local development
 specify extension add --dev /path/to/spec-kit-jira-hierarchy
